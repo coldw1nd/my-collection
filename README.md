@@ -1,5 +1,22 @@
-# Vue 3 + Vite
+# Vue + Bootstrap Collection
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+### Ссылки
+- **[GitHub Pages](https://coldw1nd.github.io/my-collection/)**
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+### Описание проекта
+В данной практике реализована интеграция JS-фреймворка (**Vue 3**) и CSS-фреймворка (**Bootstrap 5**). Создано приложение для ведения личной коллекции (фильмы, книги, игры и т.д.) с адаптивной карточной сеткой.
+
+### Реализованный функционал
+- **Добавление элементов**: форма поддерживает ввод названия, текстового описания и URL-ссылки на изображение.
+- **Отображение**: адаптивная сетка карточек (Bootstrap Grid) с автоматической подстройкой под размер экрана. Заглушка, если фото не указано.
+- **Удаление**: возможность удалить любую карточку из коллекции.
+- **Сортировка**: 
+  - Сначала новые (по дате добавления)
+  - По алфавиту (А-Я)
+  - По алфавиту (Я-А)
+- **Пустое состояние**: информационное сообщение, если коллекция пуста.
+
+### Технологии
+- **Vue 3** (Composition API, `<script setup>`)
+- **Vite**
+- **Bootstrap 5** (Компоненты: `card`, `container`, `row`, `col`, `btn`, `form-control` и классы отступов)
